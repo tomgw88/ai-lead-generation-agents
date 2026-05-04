@@ -1,0 +1,25 @@
+# Sekrety — NIGDY nie wrzucaj na GitHub
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+*.egg-info/
+
+# PyCharm
+.idea/
+*.iml
+
+# Logi
+*.log
+lead_gen.log
+
+# Excel — opcjonalnie (możesz wrzucić jako demo)
+*.xlsx
+
+# System
+.DS_Store
+Thumbs.db
